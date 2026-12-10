@@ -1,0 +1,7928 @@
+{
+  "site": "https://gazebo.kayu.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/2022/12/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/11/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/12/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/13/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/14/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/15/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/16/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/17/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/18/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/19/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/20/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/21/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/22/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/23/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/24/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/25/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/26/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/27/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/28/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/29/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/30/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/31/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/32/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/33/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/34/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/35/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/36/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/37/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/38/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/39/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/40/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/41/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/42/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/43/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/44/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/45/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/46/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/47/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/48/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/49/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/50/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/01/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/2023/02/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-bambu/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-besi/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-beton/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/gazebo-kayu/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/10/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/3/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/4/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/5/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/6/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/7/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/8/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/9/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bandung-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bandung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bangkalan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-banjar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-banjarnegara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bantul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-banyumas",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-banyuwangi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-batang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-batu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bekasi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-blitar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-blora",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bogor",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bojonegoro",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-bondowoso",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-boyolali",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-brebes",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-ciamis",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-cianjur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-cilacap",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-cilegon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-cimahi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-cirebon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-demak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-depok",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-garut",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-gresik",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-grobogan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-gunungkidul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-indramayu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jakarta-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jakarta-pusat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jakarta-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jakarta-timur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jakarta-utara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jember",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jepara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-jombang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-karanganyar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-karawang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kebumen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kediri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kendal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kepulauan-seribu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-klaten",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kudus",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kulon-progo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-kuningan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-lamongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-lebak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-lumajang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-madiun",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-magelang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-magetan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-majalengka",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-malang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-mojokerto",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-nganjuk",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-ngawi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pacitan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pamekasan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pandeglang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pangandaran",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pasuruan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pati",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pekalongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-pemalang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-ponorogo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-probolinggo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-purbalingga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-purwakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-purworejo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-rembang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-salatiga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sampang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-semarang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-serang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sidoarjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-situbondo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sleman",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sragen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-subang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sukabumi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sukoharjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sumedang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-sumenep",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-surabaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-surakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tangerang-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tangerang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tasikmalaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tegal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-temanggung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-trenggalek",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tuban",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-tulungagung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-wonogiri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-wonosobo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bambu-yogyakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bandung-barat",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bandung",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bangkalan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-banjar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-banjarnegara",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bantul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-banyumas",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-banyuwangi",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-batang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-batu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bekasi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bandung-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bandung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bangkalan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-banjar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-banjarnegara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bantul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-banyumas",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-banyuwangi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-batang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-batu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bekasi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-blitar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-blora",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bogor",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bojonegoro",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-bondowoso",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-boyolali",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-brebes",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-ciamis",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-cianjur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-cilacap",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-cilegon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-cimahi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-cirebon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-demak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-depok",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-garut",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-gresik",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-grobogan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-gunungkidul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-indramayu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jakarta-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jakarta-pusat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jakarta-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jakarta-timur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jakarta-utara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jember",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jepara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-jombang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-karanganyar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-karawang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kebumen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kediri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kendal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kepulauan-seribu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-klaten",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kudus",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kulon-progo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-kuningan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-lamongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-lebak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-lumajang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-madiun",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-magelang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-magetan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-majalengka",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-malang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-mojokerto",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-nganjuk",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-ngawi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pacitan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pamekasan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pandeglang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pangandaran",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pasuruan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pati",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pekalongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-pemalang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-ponorogo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-probolinggo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-purbalingga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-purwakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-purworejo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-rembang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-salatiga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sampang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-semarang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-serang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sidoarjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-situbondo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sleman",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sragen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-subang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sukabumi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sukoharjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sumedang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-sumenep",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-surabaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-surakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tangerang-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tangerang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tasikmalaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tegal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-temanggung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-trenggalek",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tuban",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-tulungagung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-wonogiri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-wonosobo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-besi-yogyakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bandung-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bandung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bangkalan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-banjar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-banjarnegara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bantul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-banyumas",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-banyuwangi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-batang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-batu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bekasi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-blitar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-blora",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bogor",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bojonegoro",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-bondowoso",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-boyolali",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-brebes",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-ciamis",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-cianjur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-cilacap",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-cilegon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-cimahi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-cirebon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-demak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-depok",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-garut",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-gresik",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-grobogan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-gunungkidul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-indramayu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jakarta-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jakarta-pusat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jakarta-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jakarta-timur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jakarta-utara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jember",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jepara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-jombang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-karanganyar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-karawang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kebumen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kediri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kendal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kepulauan-seribu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-klaten",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kudus",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kulon-progo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-kuningan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-lamongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-lebak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-lumajang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-madiun",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-magelang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-magetan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-majalengka",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-malang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-mojokerto",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-nganjuk",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-ngawi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pacitan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pamekasan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pandeglang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pangandaran",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pasuruan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pati",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pekalongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-pemalang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-ponorogo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-probolinggo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-purbalingga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-purwakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-purworejo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-rembang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-salatiga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sampang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-semarang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-serang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sidoarjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-situbondo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sleman",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sragen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-subang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sukabumi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sukoharjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sumedang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-sumenep",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-surabaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-surakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tangerang-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tangerang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tasikmalaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tegal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-temanggung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-trenggalek",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tuban",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-tulungagung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-wonogiri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-wonosobo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-beton-yogyakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-blitar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-blora",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bogor",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bojonegoro",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-bondowoso",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-boyolali",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-brebes",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-ciamis",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-cianjur",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-cilacap",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-cilegon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-cimahi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-cirebon",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-demak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-depok",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-garut",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-gresik",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-grobogan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-gunungkidul",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-indramayu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jakarta-barat",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jakarta-pusat",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jakarta-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jakarta-timur",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jakarta-utara",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jember",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jepara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-jombang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-karanganyar",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-karawang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bandung-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bandung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bangkalan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-banjar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-banjarnegara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bantul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-banyumas",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-banyuwangi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-batang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-batu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bekasi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-blitar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-blora",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bogor",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bojonegoro",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-bondowoso",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-boyolali",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-brebes",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-ciamis",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-cianjur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-cilacap",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-cilegon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-cimahi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-cirebon",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-demak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-depok",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-garut",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-gresik",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-grobogan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-gunungkidul",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-indramayu",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jakarta-barat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jakarta-pusat",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jakarta-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jakarta-timur",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jakarta-utara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jember",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jepara",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-jombang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-karanganyar",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-karawang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kebumen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kediri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kendal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kepulauan-seribu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-klaten",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kudus",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kulon-progo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-kuningan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-lamongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-lebak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-lumajang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-madiun",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-magelang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-magetan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-majalengka",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-malang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-mojokerto",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-nganjuk",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-ngawi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pacitan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pamekasan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pandeglang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pangandaran",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pasuruan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pati",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pekalongan",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-pemalang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-ponorogo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-probolinggo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-purbalingga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-purwakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-purworejo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-rembang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-salatiga",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sampang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-semarang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-serang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sidoarjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-situbondo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sleman",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sragen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-subang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sukabumi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sukoharjo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sumedang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-sumenep",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-surabaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-surakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tangerang-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tangerang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tasikmalaya",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tegal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-temanggung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-trenggalek",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tuban",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-tulungagung",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-wonogiri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-wonosobo",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kayu-yogyakarta",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kebumen",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kediri",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kendal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kepulauan-seribu",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-klaten",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kudus",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kulon-progo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-kuningan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-lamongan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-lebak",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-lumajang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-madiun",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-magelang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-magetan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-majalengka",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-malang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-mojokerto",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-nganjuk",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-ngawi",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pacitan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pamekasan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pandeglang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pangandaran",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pasuruan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pati",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pekalongan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-pemalang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-ponorogo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-probolinggo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-purbalingga",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-purwakarta",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-purworejo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-rembang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-salatiga",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sampang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-semarang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-serang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sidoarjo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-situbondo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sleman",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sragen",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-subang",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sukabumi",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sukoharjo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sumedang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-sumenep",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-surabaya",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-surakarta",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tangerang-selatan",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tangerang",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tasikmalaya",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tegal",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-temanggung",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-trenggalek",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tuban",
+      "score": 68,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-tulungagung",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-wonogiri",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-wonosobo",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/gazebo-yogyakarta",
+      "score": 64,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 73,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
